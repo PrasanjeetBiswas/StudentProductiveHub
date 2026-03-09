@@ -1,0 +1,271 @@
+.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  z-index: -10;
+}
+/* 
+.ovarlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 0.8);
+    z-index: -8;
+} */
+
+.bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.sign-up-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.signup-form {
+  height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-form h1 {
+  color: #003f83;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 20px 0;
+}
+
+.signup-form form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-form .inputs {
+  background-color: #ffffff;
+  width: 100%;
+  display: flex;
+  margin: 8px 0;
+  border-radius: 20px;
+  border: 2px solid #003f83;
+  position: relative;
+}
+.error {
+  position: absolute;
+  top: 90%;
+  left: 20px;
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.emailIcon {
+  color: #525252;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.showHidePassword {
+  color: #525252;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  z-index: 2;
+}
+
+.signup-form .inputs input {
+  background-color: transparent;
+  width: 100%;
+  padding: 8px 40px 8px 20px;
+  border: none;
+  outline: none;
+}
+
+.forgetPassword {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 15px;
+}
+
+.forgetPassword a {
+  color: #0053ac;
+}
+
+.signUp-btn button {
+  border: none;
+  padding: 5px 20px;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+  border-radius: 20px;
+  color: #ffffff;
+  background-color: #0053ac;
+  transition: all 0.2s ease;
+  margin: 10px 0 20px 0;
+}
+
+.signUp-btn button:hover {
+  transform: scale(1.02);
+  background-color: #003f83;
+}
+
+.signup-form .continue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.continue span {
+  height: 1px;
+  width: 100px;
+  background-color: #000000;
+}
+
+.continue p {
+  letter-spacing: 0.4px;
+  margin-top: 10px;
+}
+
+.signUpIcons {
+  display: flex;
+  gap: 10px;
+  color: #003f83;
+}
+
+.signUpIcons i {
+  height: 50px;
+  width: 50px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.signUpIcons i:hover {
+  transform: scale(1.02);
+}
+
+.signUp-footer a {
+  color: #0053ac;
+}
+
+/* login page styling */
+
+
+.login-btn button{
+  border: none;
+  padding: 5px 20px;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+  border-radius: 20px;
+  color: #ffffff;
+  background-color: #0053ac;
+  transition: all 0.2s ease;
+  margin: 0 0 20px 0;
+}
+.login-btn button:hover {
+  transform: scale(1.02);
+  background-color: #003f83;
+}
+
+.loginIcons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #003f83;
+  border-radius: 30px;
+    cursor: pointer;
+  box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+}
+
+.loginIcons i{
+    color: #0053ac;
+    font-size: 20px;
+}
+
+
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  cursor: pointer;
+}
+
+.popup-input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+.popup-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #2b6ef2;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
